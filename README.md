@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **About This Repository**
-> Structured, beginner-friendly study notes faithfully organized from the **CCNA Automation (200-901 CCNAAUTO) | Cisco DevNet Associate v1.1** course. Every note preserves the lecturer's exact simplicity, analogies, step-by-step labs, and exam tips — enriched with colorful Mermaid diagrams, quick-reference tables, and highlighted callouts.
+> Structured, beginner-friendly study notes for the **CCNA Automation (200-901 CCNAAUTO) | Cisco DevNet Associate v1.1** exam. Every note emphasizes clear explanations, practical analogies, step-by-step labs, and exam tips — enriched with colorful Mermaid diagrams, quick-reference tables, and highlighted callouts.
 
 ---
 
